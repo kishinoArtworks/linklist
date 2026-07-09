@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kishino — Artist Links</title>
+<meta name="description" content="Official links for kishino, a Japanese illustrator — original series RENMENSHI (連綿師), fan art, and hand-drawn shikishi commissions.">
+<style>
+  :root{
+    --paper:   #F3F0E7;
+    --paper-2: #EAE6D8;
+    --ink:     #201C18;
+    --ink-2:   #575047;
+    --shu:     #B5301F;   /* vermilion seal red */
+    --shu-soft:#B5301F22;
+    --line:    #C9C2B2;
+    --card:    #FBF9F2;
+    --discord: #5865F2;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:   #17130F;
+      --paper-2: #100D0A;
+      --ink:     #ECE5D6;
+      --ink-2:   #A79C8D;
+      --shu:     #D8503C;
+      --shu-soft:#D8503C2E;
+      --line:    #3C352C;
+      --card:    #221D17;
+      --discord: #7C86F5;
+    }
+  }
+  :root[data-theme="dark"]{
+      --paper:   #17130F;
+      --paper-2: #100D0A;
+      --ink:     #ECE5D6;
+      --ink-2:   #A79C8D;
+      --shu:     #D8503C;
+      --shu-soft:#D8503C2E;
+      --line:    #3C352C;
+      --card:    #221D17;
+      --discord: #7C86F5;
+  }
+  :root[data-theme="light"]{
+    --paper:   #F3F0E7;
+    --paper-2: #EAE6D8;
+    --ink:     #201C18;
+    --ink-2:   #575047;
+    --shu:     #B5301F;
+    --shu-soft:#B5301F22;
+    --line:    #C9C2B2;
+    --card:    #FBF9F2;
+    --discord: #5865F2;
+  }
+
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    background:
+      radial-gradient(120% 80% at 50% -10%, var(--paper) 60%, var(--paper-2) 100%),
+      var(--paper);
+    color: var(--ink);
+    font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    line-height: 1.6;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+  }
+  .page{
+    width: 100%;
+    max-width: 430px;
+    padding: 44px 22px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  header{ text-align:left; }
+  .seal{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px; height: 44px;
+    background: var(--shu);
+    color: #F6EFE2;
+    border-radius: 8px;
+    font-family: "Georgia", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-size: 24px;
+    font-weight: 600;
+    box-shadow: 0 2px 10px var(--shu-soft);
+    margin-bottom: 16px;
+  }
+  h1{
+    font-family: "Georgia", "Iowan Old Style", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-weight: 600;
+    font-size: 40px;
+    letter-spacing: .04em;
+    line-height: 1.1;
+  }
+  .subtitle{
+    margin-top: 8px;
+    font-size: 12px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--shu);
+    font-weight: 600;
+  }
+
+  .intro{
+    font-size: 14.5px;
+    color: var(--ink-2);
+  }
+  .intro strong{ color: var(--ink); font-weight: 600; }
+  .intro .jp{
+    display:block;
+    margin-top: 10px;
+    font-size: 12px;
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  }
+
+  .links{ display:flex; flex-direction:column; gap:14px; list-style:none; }
+  .link-card{
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 18px 16px;
+    transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+  }
+  .link-card:hover, .link-card:focus-visible{
+    transform: translateY(-2px);
+    border-color: var(--shu);
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+  }
+  .link-card:focus-visible{ outline: 2px solid var(--shu); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce){
+    .link-card{ transition:none; }
+    .link-card:hover{ transform:none; }
+  }
+  .link-kicker{
+    font-size: 10.5px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--shu);
+    margin-bottom: 6px;
+  }
+  .link-kicker.discord{ color: var(--discord); }
+  .link-title{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.35;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .link-title .arrow{
+    margin-left: auto;
+    color: var(--ink-2);
+    font-weight: 400;
+    font-size: 16px;
+  }
+  .link-note{
+    margin-top: 6px;
+    font-size: 12.5px;
+    color: var(--ink-2);
+  }
+  .link-jp{
+    margin-top: 8px;
+    font-size: 11.5px;
+    color: var(--ink-2);
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  }
+
+  .gallery{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+  .gallery-heading{
+    font-size: 10.5px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--shu);
+  }
+  .gallery figure{ margin: 0; }
+  .gallery figcaption{
+    margin-bottom: 8px;
+  }
+  .caption-en{
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .caption-jp{
+    font-size: 11.5px;
+    color: var(--ink-2);
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  }
+  .gallery img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: var(--card);
+  }
+
+  .divider{
+    border: none;
+    border-top: 1px solid var(--line);
+    margin-top: 4px;
+  }
+  footer{
+    font-size: 11.5px;
+    color: var(--ink-2);
+    letter-spacing: .06em;
+  }
+  footer .name{ color: var(--ink); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <span class="seal" aria-hidden="true">k</span>
+    <h1>kishino</h1>
+    <p class="subtitle">Illustrator &middot; Japan</p>
+  </header>
+
+  <p class="intro">
+    Japanese artist drawing <strong>original story art and fan art illustrations</strong>.
+    The hand-drawn <strong>shikishi art boards</strong> sold at this booth are kishino's work —
+    explore the world behind them, or order your own below.
+    <span class="jp" lang="ja">オリジナル作品と版権イラストを描く日本のイラストレーター kishino です。当ブースの色紙は本人の直筆です。</span>
+  </p>
+
+  <ul class="links">
+    <li>
+      <a class="link-card" href="https://kishinoartworks.github.io/renmenshi/">
+        <p class="link-kicker">Original Series</p>
+        <p class="link-title"><span lang="ja">連綿師</span> RENMENSHI — Official Site <span class="arrow" aria-hidden="true">&#8599;</span></p>
+        <p class="link-note">A Japanese fantasy where calligraphy holds spiritual power. Meet the story and characters — the site is in Japanese, but your browser's translate function works well.</p>
+        <p class="link-jp" lang="ja">オリジナル作品『連綿師』公式サイト（日本語）</p>
+      </a>
+    </li>
+    <li>
+      <a class="link-card" href="https://discordapp.com/channels/1182896156351676486/1395336027501236264">
+        <p class="link-kicker discord">Commission</p>
+        <p class="link-title">Order a Hand-Drawn Shikishi <span class="arrow" aria-hidden="true">&#8599;</span></p>
+        <p class="link-note">Original characters or fan art — order via the form in the BANSHO community server. A Discord account (and joining the server) is required.</p>
+        <p class="link-jp" lang="ja">色紙オーダーフォーム（BANSHOコミュニティ Discord内）</p>
+      </a>
+    </li>
+  </ul>
+
+  <section class="gallery" aria-label="Gallery of hand-drawn shikishi">
+    <h2 class="gallery-heading">Gallery &mdash; Hand-Drawn Shikishi</h2>
+
+    <figure>
+      <figcaption>
+        <p class="caption-en">Original &mdash; RENMENSHI / Shumari &amp; Rigen</p>
+        <p class="caption-jp" lang="ja">連綿師／シュマリ＆理玄</p>
+      </figcaption>
+      <img src="img/renmenshi-shumari-rigen.jpg" alt="Two ink-drawn shikishi art boards: Shumari holding a fox mask (red frame) and Rigen holding a brush (blue frame), characters from RENMENSHI" loading="lazy">
+    </figure>
+
+    <figure>
+      <figcaption>
+        <p class="caption-en">Fan Art &mdash; Genshin Impact / Durin &amp; Scaramouche</p>
+        <p class="caption-jp" lang="ja">原神／ドゥリン＆傘っち</p>
+      </figcaption>
+      <img src="img/genshin-durin-scaramouche.jpg" alt="Ink-drawn shikishi of Durin from Genshin Impact holding a grumpy black cat" loading="lazy">
+    </figure>
+
+    <figure>
+      <figcaption>
+        <p class="caption-en">Fan Art &mdash; Genshin Impact / Columbina &amp; Sandrone</p>
+        <p class="caption-jp" lang="ja">原神／コロンビーナ＆サンドローネ</p>
+      </figcaption>
+      <img src="img/genshin-columbina-sandrone.jpg" alt="Color shikishi of Columbina and Sandrone from Genshin Impact drawn in a chibi style" loading="lazy">
+    </figure>
+  </section>
+
+  <hr class="divider">
+  <footer>
+    <span class="name">&copy; kishino</span> &middot; original artwork &amp; commissions
+  </footer>
+</div>
+</body>
+</html>
