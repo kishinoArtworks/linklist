@@ -209,6 +209,30 @@
     background: var(--card);
   }
 
+  /* Sold-out overlay */
+  .img-wrap{ position: relative; overflow: hidden; border-radius: 10px; }
+  .img-wrap.sold img{ filter: grayscale(.35) brightness(.82); }
+  .sold-ribbon{
+    position: absolute;
+    top: 8px;
+    left: -72px;
+    width: 240px;
+    transform: rotate(-30deg);
+    transform-origin: center;
+    background: #B5301F;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: .18em;
+    text-indent: .18em;
+    line-height: 1.02;
+    padding: 8px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,.35);
+    pointer-events: none;
+    text-transform: uppercase;
+  }
+
   .divider{
     border: none;
     border-top: 1px solid var(--line);
@@ -289,7 +313,10 @@
         <p class="caption-en">Fan Art &mdash; Genshin Impact / Columbina &amp; Sandrone</p>
         <p class="caption-jp" lang="ja">原神／コロンビーナ＆サンドローネ</p>
       </figcaption>
-      <img src="img/genshin-columbina-sandrone.jpg" alt="Color shikishi of Columbina and Sandrone from Genshin Impact drawn in a chibi style" loading="lazy">
+      <div class="img-wrap sold">
+        <img src="img/genshin-columbina-sandrone.jpg" alt="Color shikishi of Columbina and Sandrone from Genshin Impact drawn in a chibi style — sold out" loading="lazy">
+        <span class="sold-ribbon" aria-label="Sold out">SOLD<br>OUT</span>
+      </div>
     </figure>
   </section>
 
